@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Multicapas 📞 </title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <div class="container">
+        <header class="agenda-header">
+            <img src="png.icon.png" alt="Icono de Teléfono" class="header-icon">
+            <h1>Agenda WEB</h1>
+        </header>
+        
+        <div class="main-content-flex">
+            
+            <section class="form-section">
+                <h3>Agrega un nuevo contacto</h3>
+                <form id="add-contact-form">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" required>
+
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+
+                    <button type="submit" class="primary-button">Guardar Contacto</button>
+                </form>
+            </section>
+
+            <section class="list-section">
+                <h3>Listado de Contactos</h3>
+                <p id="load-message"></p>
+                <ul id="contact-list">
+                    </ul>
+            </section>
+        </div>
+        
+        <footer>
+            <div class="footer-icon-container">
+                </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
